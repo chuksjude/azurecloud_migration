@@ -1,11 +1,6 @@
-# azurecloud_migration
-Why 70% of Azure Migration fail before they start
+# Planning an Azure migration
 
-
-Why 70% of Azure Migrations Fail Before They Start — A Strategic Analysis and Framework for Success
-Cloud migration is often framed as a technical upgrade, but in reality it is an organizational transformation involving architecture, operations, governance, finance, and culture. Many enterprises announce cloud initiatives with ambitious timelines, yet a large percentage of projects stall long before workloads reach the cloud. Observational patterns across enterprise transformation programs suggest that up to 70% of Azure migrations fail before they even begin execution, primarily during the planning and strategy phase.
-The failure rarely stems from technology limitations. Instead, it originates from misaligned strategy, poor architectural planning, and unrealistic assumptions about cloud operating models.
-________________________________________
+An Azure migration changes how an organisation designs, secures and operates its systems. These planning notes cover application dependencies, landing zones, governance, operating models and costs that teams should assess before moving workloads.
 
 1. The Strategy Gap: Treating Cloud as Infrastructure Instead of a Platform
    
